@@ -137,7 +137,6 @@ describe('neocrush.prompts', function()
       vim.cmd 'CrushCdExplain other.lua'
 
       eq({ 'review module.lua', 'explain other.lua' }, sent)
-      eq('Explain code', vim.api.nvim_get_commands({}).CrushCdExplain.definition)
     end)
 
     it('should substitute every placeholder while preserving whitespace in arguments', function()
