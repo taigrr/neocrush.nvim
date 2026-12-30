@@ -111,7 +111,7 @@ function M.context()
 
   return {
     path = path,
-    uri = path ~= '' and ('file://' .. path) or '',
+    uri = path ~= '' and vim.uri_from_fname(path) or '',
     line = row,
     column = col,
     context_before = before,
